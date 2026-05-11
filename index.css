@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body, #root { height: 100%; margin: 0; padding: 0; overflow-x: hidden; }
+body { background-color: #050810; color: #c8d6e8; -webkit-font-smoothing: antialiased; overscroll-behavior: none; }
+button { background: none; border: none; cursor: pointer; padding: 0; color: inherit; font: inherit; }
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: #050810; }
+::-webkit-scrollbar-thumb { background: #1a2540; border-radius: 2px; }
+::selection { background: #00e5ff33; color: #00e5ff; }
+.min-h-screen { min-height: 100vh; min-height: 100dvh; }
